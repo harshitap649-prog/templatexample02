@@ -1,0 +1,22 @@
+{
+  "name": "nature-ngo-template",
+  "version": "1.0.0",
+  "description": "Nature-themed NGO website template",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "start": "npx live-server --port=3000 --open=/index.html"
+  },
+  "keywords": [
+    "ngo",
+    "template",
+    "nature",
+    "website"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
+
